@@ -1,4 +1,4 @@
-FROM ruby:4.0.10
+FROM ruby:4.1.0
 
 RUN groupadd --system ruby && \
     useradd --system --create-home --gid ruby ruby && \
